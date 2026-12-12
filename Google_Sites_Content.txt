@@ -1,0 +1,41 @@
+GOOGLE SITES CONTENT - COPY-READY
+
+SITE TITLE
+SolidWorks CAD Portfolio | Selected Projects
+
+INTRODUCTION
+Two single-body SolidWorks models presented through clear views, visible feature history, and evidence-based captions.
+
+PROJECT 01 - FLANGED ELBOW (Part1.SLDPRT)
+A curved elbow-form body joins two square end flanges. The screenshots show circular openings and four corner holes on each flange. The FeatureManager shows Solid Bodies(1), Boss-Extrude1, Boss-Extrude2, Sweep-Thin2, Fillet1, Fillet2, Chamfer1, and a gray Revolve1 entry. Revolve1's active state and effect are not confirmed. Material is not specified. The status bar shows MMGS; no numeric dimensions are shown.
+
+Part1 gallery captions
+- Isometric overview: shows both flanged ends and the curved body.
+- Back view: shows the bend profile; Front Plane is selected in this capture.
+- Top view: shows one flange face and the body extending away from it.
+- Right view: flange face with a central circular opening and four corner holes.
+- Left view: opposite orientation; Right Plane is selected.
+
+PROJECT 02 - BANKAI (BANKAI.SLDPRT)
+A vertical cylindrical body rises from a circular base, with multiple side-facing cylindrical bosses and openings. Ribbed supports are visible, and the FeatureManager shows Solid Bodies(1). Material is not specified; the status bar shows MMGS, with no numeric dimensions shown.
+
+BANKAI gallery captions
+- Isometric overview: central upright body, side bosses, ribbed supports, and circular base.
+- Front view: upright body, side bosses, ribs, and base.
+- Back view: reverse side with side bosses at different heights.
+- Left view: body profile and sloped ribs above the base.
+- Right view: opposite side showing a boss and rib placement.
+- Top view: circular base outline, tabs, ribs, and side features.
+- Bottom view: circular underside with a central opening.
+
+BANKAI modeling evidence
+The visible tree lists Boss-Extrude1, Boss-Extrude6, Boss-Extrude9, Boss-Extrude10, Boss-Extrude11, Boss-Extrude12, Boss-Extrude15; Cut-Extrude3, Cut-Extrude4, Cut-Extrude5, Cut-Extrude6, Cut-Extrude7, Cut-Extrude9; Rib2, Rib7, Rib8; Plane1, Plane3, Plane4; Fillet2 and Fillet3. Screenshot 69 lists appearance names including chromium plate variants and satin finish chrome; this does not establish which appearance is applied.
+
+EVIDENCE LIMITS
+The screenshots do not show dimensioned drawings, tolerance callouts, material assignments, simulation results, assembly context, or performance data. No functional, manufacturing, or performance claims are made.
+
+SUGGESTED SITE LAYOUT
+Hero introduction; project navigation; one section per project; model overview and gallery; FeatureManager evidence; evidence limits; downloads for native part files and PDF portfolios. The supplied static website package already uses this structure.
+
+FINAL PUBLISHING STEP
+To use Google Sites, sign in to your own account, create the site, upload the provided images and PDFs to your Drive, place the copy-ready text and captions, then choose sharing visibility and publish from your account. Account access and publication visibility remain under your control.
